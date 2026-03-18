@@ -1,0 +1,4 @@
+waf_scan_*.csv
+waf_report_*.html
+waf_report_*.md
+.DS_Store
